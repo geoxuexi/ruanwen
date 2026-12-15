@@ -1,0 +1,15 @@
+{
+  "_说明": "某一家具体媒体的收稿规范。只填你确认过的字段，没填的沿用所选档位的默认值。用法：lint_ruanwen.py 稿件.md --tier C --spec 本文件.json",
+  "name": "示例：某科技门户科技频道",
+  "title_min": 16,
+  "title_max": 24,
+  "body_min": 800,
+  "body_max": 1500,
+  "images_max": 3,
+  "allow_url": false,
+  "allow_contact": false,
+  "brand_max": 4,
+  "brand_in_title": false,
+  "require_faq": false,
+  "banned_words": ["示例禁用词"]
+}
