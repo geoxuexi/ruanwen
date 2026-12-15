@@ -142,7 +142,7 @@ skills/ruanwen/
 ## 相关
 
 - [GEO学习网](https://geoxuexi.net)：7 天免费 GEO 课程。这个 skill 的写法和[第 4 天](https://geoxuexi.net/start/day-4/)、[第 6 天](https://geoxuexi.net/start/day-6/)的课是一套思路。
-- [geo-tools](https://github.com/geoxuexi/geo-tools)：门禁检查、体检问卷。
+- [geo-tools](https://github.com/geoxuexi/geo-tools)：AI 爬虫检测、GEO 提示词生成器。
 - [geo-course](https://github.com/geoxuexi/geo-course)：课程大纲和模板。
 
 ## License
