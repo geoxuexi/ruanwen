@@ -1,22 +1,35 @@
-<p align="center">
-  <a href="https://geoxuexi.net"><img src="assets/banner.svg" alt="ruanwen：中文品牌稿写作与质检 Skill，GEO学习网出品" width="100%"></a>
+<div align="center">
+
+<a href="https://geoxuexi.net"><img src="assets/logo.svg" width="88" height="88" alt="GEO学习网"></a>
+
+<h1>ruanwen</h1>
+
+<p><b>过得了审稿，AI 愿意引用，不踩广告法</b></p>
+
+<p>中文品牌稿写作与质检 Skill，适用于 Claude Code、Claude、Codex 等支持 <code>SKILL.md</code> 的智能体。<a href="https://geoxuexi.net">GEO学习网</a>出品</p>
+
+<p>
+  <a href="https://github.com/geoxuexi/ruanwen/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/geoxuexi/ruanwen?style=flat&logo=github&color=yellow"></a>
+  <a href="https://github.com/geoxuexi/ruanwen/commits/main"><img alt="最近更新" src="https://img.shields.io/github/last-commit/geoxuexi/ruanwen?label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0&color=brightgreen"></a>
+  <img alt="版本 0.5.0" src="https://img.shields.io/badge/version-0.5.0-orange">
+  <a href="LICENSE"><img alt="MIT 协议" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-SKILL.md-8A2BE2">
+  <img alt="Python 3" src="https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white">
+  <img alt="欢迎提 PR" src="https://img.shields.io/badge/PRs-welcome-ff69b4">
+  <a href="https://geoxuexi.net"><img alt="官网 geoxuexi.net" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-geoxuexi.net-0f6b5c"></a>
 </p>
 
-<p align="center">
-  <a href="https://geoxuexi.net/start/day-4/">配套课程：怎么写一篇 AI 愿意引用的文章</a> ·
-  <a href="https://geoxuexi.net/start/">7 天免费课程</a> ·
+<p>
+  <a href="#安装">安装</a> ·
+  <a href="#使用">使用</a> ·
+  <a href="#单独使用质检脚本">质检脚本</a> ·
+  <a href="https://geoxuexi.net/start/day-4/">配套课程</a> ·
   <a href="https://github.com/geoxuexi/geo-tools">更多工具</a>
 </p>
 
-<p align="center">
-  <img alt="MIT 协议" src="https://img.shields.io/badge/协议-MIT-0f6b5c">
-  <img alt="版本 0.5.0" src="https://img.shields.io/badge/版本-0.5.0-0f6b5c">
-  <img alt="质检脚本零依赖" src="https://img.shields.io/badge/质检脚本-零依赖-0f6b5c">
-</p>
+</div>
 
-# ruanwen · 中文品牌稿写作与质检 Skill
-
-[GEO学习网](https://geoxuexi.net) 出品。
+---
 
 把品牌资料写成**能过媒体审稿、能被中文 AI 引擎引用、不踩广告法**的软文，并附带发稿所需的全部配件。
 
